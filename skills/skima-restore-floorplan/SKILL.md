@@ -1,9 +1,9 @@
 ---
 name: skima-restore-floorplan
-description: "Reconstruct walls, rooms, openings and sanitary fixtures including urinals, toilets, basins, cubicles and shower enclosures, built-in wardrobes, kitchen base cabinets and cooktops from a floor plan image to create editable CAD and a 3D model. Furniture modeling is optional."
+description: "Convert a floor plan image or scan into an editable CAD drawing (DXF) and a 3D model. Reconstruct walls, rooms, openings and sanitary fixtures including urinals, toilets, basins, cubicles and shower enclosures, built-in wardrobes, kitchen base cabinets and cooktops. Furniture modeling is optional."
 ---
 
-# Skima — Floor plan restoration
+# Skima — Floor plan image to editable CAD and 3D
 
 Ask for the complete floor plan image if it is missing. Pass known dimensions and units in the brief. Flag uncertain scale and openings for review. Set includeFurniture only when the user requests furniture modeling.
 
@@ -13,6 +13,7 @@ One source file per request. Maximum sizes by format are .jpg (10485760 bytes), 
 
 - Convert this apartment floor plan image into editable CAD and a 3D model.
 - Can you turn a scanned floor plan into a DXF drawing?
+- Turn this image into an editable floor plan.
 
 ## Connect and submit
 

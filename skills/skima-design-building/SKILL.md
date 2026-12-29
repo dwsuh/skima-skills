@@ -1,6 +1,6 @@
 ---
 name: skima-design-building
-description: "Propose a floor-by-floor layout from a building exterior and a brief. Review the proposal before generating architectural drawings and a 3D model. Floor plans include sanitary fixtures including urinals, toilets, basins, cubicles and shower enclosures, built-in wardrobes, kitchen base cabinets and cooktops by default. Furniture modeling is optional."
+description: "Turn a building exterior photo or rendering into a proposed floor layout, architectural drawings and a 3D model. Review the proposal before generating drawings. Floor plans include sanitary fixtures including urinals, toilets, basins, cubicles and shower enclosures, built-in wardrobes, kitchen base cabinets and cooktops by default. Furniture modeling is optional."
 ---
 
 # Skima — Architectural design from a photo
